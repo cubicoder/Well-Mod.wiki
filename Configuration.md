@@ -8,7 +8,7 @@ Server config (located in the `serverconfig` folder in the directory for each wo
 * `onlyOnePerChunk`: When set to true, all wells in the chunk will stop working while there's more than 1 (default: **false**)
 * `dataList`: Handle what fluids wells collect based on biome, and how much (default: `["{}"]`)
 
-### Data
+# Data
 Data is stored in a list. Each entry can take the following format:  
 `{MinTicks:50,MaxTicks:60,Fluid:{FluidName:"minecraft:lava",Amount:1000},Biomes:["minecraft:forest","minecraft:plains"],BiomeTags:["minecraft:is_nether"]}`
 * `Fluid` (required) defines the fluid name and amount in millibuckets to be generated.
