@@ -18,6 +18,7 @@ Data is stored in a list. Each entry can take the following format:
 ```
 * `Fluid` (required) defines the fluid name and amount in millibuckets to be generated.
 * `MinTicks` and `MaxTicks` (optional) define the random range of ticks in which a well will generate the specified fluid. For a constant interval, set these to the same number. If not included, values will revert to the internal default (`MinTicks:160` and `MaxTicks:200`).
-* `Biomes` and `BiomeTags` (optional) are lists of biomes and biome tags for which this data entry will apply. If not included, the data entry will apply to all biomes, essentially becoming a new default entry.
+* `Biomes` and `BiomeTags` (optional) are lists of biomes and biome tags for which this data entry will apply. If not included, the data entry will apply to all biomes, essentially becoming a new default entry.  
+**NOTE:** in 1.16, biome tags do not exist; instead, biome categories are used. They mostly correspond with the biome tags, but the way to enter them into the data config is different. Do not include the namespace, and remove the `is_`. For example, instead of `BiomeTags:["minecraft:is_nether"]`, you would just write `BiomeTags:["nether"]`.
 
 Using a configuration GUI mod, such as MrCrayfish's [Configured](https://github.com/MrCrayfish/Configured), is highly recommended.
